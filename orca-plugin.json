@@ -1,17 +1,33 @@
 {
   "manifestVersion": 2,
   "id": "commit-lanes",
-  "name": "Git Graph",
-  "version": "0.1.0",
-  "description": "Browse local Git history and changes, open files in Orca, and fetch on demand.",
+  "name": "Git Graph Sidebar",
+  "version": "0.1.1",
+  "description": "Browse Git history in Orca's sidebar, select a commit to see its changed files, and pin a project while you chat. Open files and working-tree diffs in Orca's own tabs.",
   "license": "MIT",
+  "cover": {
+    "path": "docs/marketplace-cover.png",
+    "alt": "Git Graph Sidebar title above a commit graph with branching lanes and labels for local branches, a remote branch, and a release tag."
+  },
+  "screenshots": [
+    {
+      "path": "docs/git-graph.png",
+      "alt": "The Trail Notes commit graph with a merge selected and its parent selector, changed files, and line counts below.",
+      "caption": "Select a merge to see what changed from either parent."
+    },
+    {
+      "path": "docs/uncommitted-changes.png",
+      "alt": "The pinned Trail Notes project with Uncommitted changes selected, showing staged, unstaged, and untracked files.",
+      "caption": "Pin a project and review staged, unstaged, and untracked files."
+    }
+  ],
   "engines": { "orca": ">=1.4.327" },
   "execution": "trusted-worker",
   "pluginApi": 1,
   "main": "src/worker.mjs",
   "contributes": {
     "panels": [
-      { "id": "commit-lanes", "title": "Git Graph", "icon": "branch", "entry": "src/panel.html", "ui": "html" }
+      { "id": "commit-lanes", "title": "Git Graph Sidebar", "icon": "branch", "entry": "src/panel.html", "ui": "html" }
     ]
   },
   "capabilities": [
