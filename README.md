@@ -2,6 +2,8 @@
 
 Browse commits in Orca's sidebar and select one to see the files it changed. I built Git Graph because I liked the compact sidebar in [Git Graph for Herdr](https://github.com/rabeeh-ta/herdr-git-graph/tree/v0.3.3) and wanted to review files and local changes in Orca's own tabs.
 
+![Git Graph sidebar showing branches and tags in the sample Trail Notes repository, with four changed files and their line counts below the selected merge commit.](docs/git-graph.png)
+
 ## Install
 
 You need the Orca desktop app (1.4.327 or later) and local Git. To install from GitHub with the `orca` CLI, run:
