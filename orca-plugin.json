@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "id": "commit-lanes",
+  "name": "Git Graph",
+  "version": "0.1.0",
+  "description": "Browse local Git history and changes, open files in Orca, and fetch on demand.",
+  "license": "MIT",
+  "engines": { "orca": ">=1.4.327" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.mjs",
+  "contributes": {
+    "panels": [
+      { "id": "commit-lanes", "title": "Git Graph", "icon": "branch", "entry": "src/panel.html", "ui": "html" }
+    ]
+  },
+  "capabilities": [
+    { "kind": "workspace:read" },
+    { "kind": "workspace:write" }
+  ]
+}
